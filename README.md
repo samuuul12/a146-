@@ -108,3 +108,6 @@ latemount,wait,check,quota,reservedsize=128M,checkpoint=fs,,fscompress
 - `fsck.erofs` OK
 - Content **identical** to stock **except** for `fstab.s5e8535`
 - 1549 SELinux xattrs ✓ · 191 symlinks ✓ · uid/gid
+
+
+I will soon release the images and scripts I used.
